@@ -2,7 +2,17 @@
 
 CampusHub is a student study-planning dashboard for tracking coursework, deadlines, and learning materials in one place. It helps students replace scattered notes and calendars with a single view of assignment progress, upcoming work, and saved study resources.
 
-> **Project status:** Local development project. No hosted deployment is currently configured.
+> **Project Status:** Deployed full-stack student management application.
+
+## Live Deployment
+
+- **Frontend:** [CampusHub on Vercel](https://campus-hub-tarak-d.vercel.app)
+- **Backend:** [CampusHub API on Render](https://campushub-api-5030.onrender.com)
+
+## Demo Video
+
+- **Google Drive:** [Watch the CampusHub demo](https://drive.google.com/file/d/1ocsMER1qFhRfMRjwfahfh9gn4daCqvKp/view?usp=sharing)
+- **Repository video:** [docs/demo/CampusHub-Demo.mp4](docs/demo/CampusHub-Demo.mp4)
 
 ## Features
 
@@ -145,9 +155,15 @@ CampusHub/
 │   │   ├── App.tsx           # Routes and demo-login flow
 │   │   └── main.tsx          # React entry point
 │   ├── package.json
+│   ├── vercel.json
+│   ├── vite.config.ts
+│   ├── tsconfig.json
 │   └── README.md             # Vite template documentation
-├── CampusHub-Stitch-Export/
-│   └── campushub_design_system.md
+├── docs/
+│   └── demo/
+│       └── CampusHub-Demo.mp4
+├── screenshots/
+│   └── login-demo.webp and dashboard, assignment, planner, and resource screenshots
 └── README.md
 ```
 
@@ -263,21 +279,21 @@ npm run build
 
 ## Demo Deployment
 
-**Live demo:** *Not deployed. Add the public demo URL here after deployment.*
+- **Frontend:** [https://campus-hub-tarak-d.vercel.app](https://campus-hub-tarak-d.vercel.app)
+- **Backend:** [https://campushub-api-5030.onrender.com](https://campushub-api-5030.onrender.com)
 
 ## Current Limitations
 
-- Demo login is client-side only; there are no user accounts, passwords, or server-side authorization.
-- Demo login and focus-session state are stored in the current browser and are not synchronized between users or devices.
-- The default database is a local SQLite file. The project does not currently include a database migration workflow or a production deployment configuration.
+- Demo login is client-side only and is not real authentication: it requires no username or password.
+- There is no server-side user authorization or per-user data ownership.
+- Demo login state is browser-specific and is not synchronized between users or devices.
+- Focus session state is browser-specific and is not synchronized between users or devices.
+- The default database is SQLite, and the project does not currently include a database migration workflow or backup support.
 - Dashboard recent-resource dates may not match the Resources Library date near a UTC/Asia-Kolkata calendar boundary; date formatting should be made consistent across those views.
-- No hosted demo URL or application screenshots are included yet.
 
 ## Future Improvements
 
 - Add secure authentication, per-user data ownership, and authorization.
 - Add database migrations, backup guidance, and a production database option.
-- Deploy the frontend and backend, configure production CORS, and publish the resulting demo URL.
 - Add automated frontend and end-to-end coverage.
 - Use one shared timezone-aware formatter for resource timestamps throughout the application.
-- Capture and include current screenshots for the submission.

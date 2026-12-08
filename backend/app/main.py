@@ -162,7 +162,9 @@ app = FastAPI(title="CampusHub API", version="1.0.0", lifespan=lifespan)
 allowed_origins = [
     origin.strip()
     for origin in os.getenv(
-        "CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173"
+        "CORS_ORIGINS",
+        "http://localhost:5173,http://127.0.0.1:5173,"
+        "https://campus-hub-tarak-d.vercel.app",
     ).split(",")
     if origin.strip()
 ]

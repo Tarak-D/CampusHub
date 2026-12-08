@@ -136,3 +136,24 @@ def test_dashboard_statistics_are_database_backed(client: TestClient) -> None:
     assert stats.json()["total_resources"] == 1
     assert len(stats.json()["upcoming_deadlines"]) == 2
     assert len(stats.json()["recent_resources"]) == 1
+
+
+def test_production_origin_is_allowed(client: TestClient) -> None:
+    origin = "https://campus-hub-tarak-d.vercel.app"
+
+    response = client.get("/api/dashboard", headers={"Origin": origin})
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] == origin
+    assert response.headers["access-control-allow-credentials"] == "true"
+
+    preflight = client.options(
+        "/api/dashboard",
+        headers={
+            "Origin": origin,
+            "Access-Control-Request-Method": "GET",
+            "Access-Control-Request-Headers": "content-type",
+        },
+    )
+    assert preflight.status_code == 200
+    assert preflight.headers["access-control-allow-origin"] == origin
+    assert "GET" in preflight.headers["access-control-allow-methods"]

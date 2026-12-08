@@ -48,6 +48,36 @@ CampusHub is a student study-planning dashboard for tracking coursework, deadlin
 - Use **Logout** in the application navigation to clear the local demo session.
 - This is a demonstration flow, not real authentication.
 
+## Application Screenshots
+
+### Demo Login
+
+![CampusHub demo login screen](screenshots/login-demo.webp)
+
+### Dashboard
+
+![CampusHub dashboard overview](screenshots/dashboard-01-overview.webp)
+
+![CampusHub upcoming deadlines](screenshots/dashboard-02-deadlines.webp)
+
+### Assignment Manager
+
+![CampusHub assignments overview](screenshots/assignments-01-overview.webp)
+
+![CampusHub assignment list](screenshots/assignments-02-list.webp)
+
+### Study Planner
+
+![CampusHub study planner focus view](screenshots/study-planner-01-focus.webp)
+
+![CampusHub study planner workload view](screenshots/study-planner-02-workload.webp)
+
+### Study Resources Library
+
+![CampusHub study resources library](screenshots/study-resources-01-library.webp)
+
+![CampusHub study resources library alternate view](screenshots/study-resources-02-library.webp)
+
 ## Technology Stack
 
 ### Frontend
@@ -230,18 +260,6 @@ npm run build
 ```
 
 `npm run build` runs the TypeScript project checks (`tsc -b`) before creating the Vite production build.
-
-## Screenshots
-
-Add current application screenshots before submission. These are placeholders, not screenshots of a hosted deployment.
-
-| Screen | Placeholder |
-|---|---|
-| Dashboard | *Add Dashboard screenshot here* |
-| Assignment Manager | *Add Assignments screenshot here* |
-| Study Resources Library | *Add Resources screenshot here* |
-| Study Planner and Focus Session | *Add Planner screenshot here* |
-| Demo Login | *Add Login screenshot here* |
 
 ## Demo Deployment
 

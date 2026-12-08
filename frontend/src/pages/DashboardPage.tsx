@@ -43,7 +43,7 @@ export function DashboardPage() {
         <div className="flex flex-col gap-5">
           <section aria-labelledby="welcome-heading" className="flex flex-col gap-gutter-md md:flex-row md:items-center md:justify-between">
             <div className="flex flex-col gap-1">
-              <h2 id="welcome-heading" className="font-headline text-headline-lg text-light-on-surface">Good morning, Alex!</h2>
+              <h2 id="welcome-heading" className="font-headline text-headline-lg text-light-on-surface">Welcome back!</h2>
               <p className="font-body text-body-lg text-light-on-surface-variant">Here&apos;s what&apos;s happening with your studies today.</p>
             </div>
             <div className="flex flex-wrap items-center gap-3">

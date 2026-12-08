@@ -90,7 +90,7 @@ function AppShellContent({ onLogout }: { onLogout: () => void }) {
           <div className="flex items-center gap-3 px-2 py-1.5">
             <ProfileAvatar size="large" />
             <div className="min-w-0 flex-1">
-              <p className="truncate font-title text-title-sm text-light-on-surface">Alex Morgan</p>
+              <p className="truncate font-title text-title-sm text-light-on-surface">Tarak Dhone</p>
               <p className="truncate font-body text-body-sm text-light-on-surface-variant">Student</p>
             </div>
           </div>
@@ -154,14 +154,14 @@ function AppShellContent({ onLogout }: { onLogout: () => void }) {
                     className="flex shrink-0 items-center gap-2.5 rounded border border-light-outline-variant bg-light-surface py-1.5 pl-1.5 pr-2.5 transition-colors duration-state-change hover:bg-light-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue"
                   >
                     <ProfileAvatar size="small" />
-                    <span className="hidden font-label text-label-lg text-light-on-surface md:inline">Alex Morgan</span>
+                    <span className="hidden font-label text-label-lg text-light-on-surface md:inline">Tarak Dhone</span>
                     <ChevronDown className="h-4 w-4 shrink-0 text-light-on-surface-variant" strokeWidth={1.75} />
                   </button>
                 </DropdownMenu.Trigger>
                 <DropdownMenu.Portal>
                   <DropdownMenu.Content align="end" sideOffset={8} className="z-50 w-48 rounded-md border border-light-outline-variant bg-light-surface py-1.5 shadow-md">
                     <div className="border-b border-light-outline-variant px-3.5 py-2">
-                      <p className="font-title text-title-sm text-light-on-surface">Alex Morgan</p>
+                      <p className="font-title text-title-sm text-light-on-surface">Tarak Dhone</p>
                       <p className="font-body text-body-sm text-light-on-surface-variant">Student</p>
                     </div>
                     <DropdownMenu.Item
@@ -202,10 +202,10 @@ function ProfileAvatar({ size }: { size: 'small' | 'large' }) {
   return (
     <span
       role="img"
-      aria-label="Alex Morgan"
+      aria-label="Tarak Dhone"
       className={`inline-flex shrink-0 items-center justify-center rounded-full border border-light-outline-variant bg-light-primary-container font-label font-semibold text-light-on-primary-container ${sizeClassName}`}
     >
-      AM
+      TD
     </span>
   )
 }
